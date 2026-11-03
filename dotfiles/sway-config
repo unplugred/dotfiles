@@ -167,6 +167,7 @@ for_window {
 	[class="Magic Carpet" instance="Magic Carpet"] floating enable
 	[class="ModMan" instance="ModMan"] floating enable
 	[class="Sucrose" instance="Sucrose"] floating enable
+	[class="Morse Gate" instance="Morse Gate"] floating enable
 	[class="FM+" instance="FM+"] floating enable
 	[class="Proto" instance="Proto"] floating enable
 }
