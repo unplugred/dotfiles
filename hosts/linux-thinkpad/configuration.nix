@@ -214,8 +214,10 @@ Exec=sway'';
 	users.users.mel = {
 		isNormalUser = true;
 		extraGroups = [
-			"wheel" # sudo
-			"audio" # musnix + yabridge
+			"wheel"   # sudo
+			"audio"   # musnix + yabridge
+			"scanner" # scanners
+			"lp"      # scanners
 		];
 		packages = with pkgs; [ ];
 	};
@@ -232,7 +234,9 @@ Exec=sway'';
 	};
 	services.udev.packages = [ pkgs.dolphin-emu ];
 
-	#services.printing.enable = true;
+	hardware.sane.enable = true;
+	services.printing.enable = true;
+
 	#services.hardware.openrgb.enable = true;
 
 	security.rtkit.enable = true;
