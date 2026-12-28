@@ -1,0 +1,268 @@
+{
+    "Name": "radio",
+    "Options": {
+        "ApplyWindowSize": true
+    },
+    "ToolbarState": "AAAA/wAAAAH9AAAAAAAABDQAAADvAAAABAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAWAE0AZQBuAHUAVABvAG8AbABiAGEAcgAAAAAA/////wAAAAAAAAAA",
+    "Toolbars": [
+    ],
+    "Version": 1,
+    "Widgets": [
+        {
+            "SplitterHorizontal": {
+                "Locked": [
+                    true,
+                    false
+                ],
+                "Margins": {
+                    "Bottom": 0,
+                    "Left": 0,
+                    "Right": 0,
+                    "Top": 0
+                },
+                "Spacing": 0,
+                "State": "AAAA/wAAAAEAAAACAAAA4gAAA1IA/////wEAAAABAA==",
+                "Widgets": [
+                    {
+                        "SplitterVertical": {
+                            "Locked": [
+                                false,
+                                true,
+                                true,
+                                true
+                            ],
+                            "Margins": {
+                                "Bottom": 0,
+                                "Left": 0,
+                                "Right": 0,
+                                "Top": 0
+                            },
+                            "Spacing": 0,
+                            "State": "AAAA/wAAAAEAAAAEAAACDwAAAN8AAAA+AAAAGAD/////AQAAAAIA",
+                            "Widgets": [
+                                {
+                                    "RadioGuide": {
+                                        "CollapsedSections": [
+                                            "Countries",
+                                            "Eras",
+                                            "Genres",
+                                            "More Genres",
+                                            "Talk"
+                                        ],
+                                        "Margins": {
+                                            "Bottom": 0,
+                                            "Left": 0,
+                                            "Right": 0,
+                                            "Top": 0
+                                        },
+                                        "ShowScrollbar": true
+                                    }
+                                },
+                                {
+                                    "ArtworkPanel": {
+                                        "ArtworkScaling": 0,
+                                        "CoverAlignment": 132,
+                                        "CoverType": 0,
+                                        "DoubleClickAction": 1,
+                                        "FadeCoverChanges": false,
+                                        "FadeDurationMs": 1000,
+                                        "MiddleClickAction": 3,
+                                        "TrackPreference": 0
+                                    }
+                                },
+                                {
+                                    "ScriptDisplay": {
+                                        "BackgroundBlur": 0,
+                                        "BackgroundColour": "",
+                                        "BackgroundCoverType": 0,
+                                        "BackgroundCustomImage": "",
+                                        "BackgroundFadeDuration": 0,
+                                        "BackgroundImageMode": 0,
+                                        "BackgroundMaxSize": 0,
+                                        "BackgroundOpacity": 40,
+                                        "BackgroundPosition": 4,
+                                        "BackgroundScaling": 0,
+                                        "BackgroundTrackPreference": 0,
+                                        "Font": "",
+                                        "ForegroundColour": "",
+                                        "HorizontalAlignment": 4,
+                                        "LinkColour": "",
+                                        "Margins": {
+                                            "Bottom": 0,
+                                            "Left": 0,
+                                            "Right": 0,
+                                            "Top": 0
+                                        },
+                                        "Script": "$if(%isstopped%,\n<b>Playback stopped</b>,\n<sized=1><b>$if2(%station%,$if(%streamtitle%,,%title%))</b></sized>\n$crlf()\n$if2(%streamtitle%,[$join( - ,%artist%,%title%)])\n)",
+                                        "ShowScrollbar": true,
+                                        "TrackPreference": 0,
+                                        "VerticalAlignment": 128
+                                    }
+                                },
+                                {
+                                    "SplitterHorizontal": {
+                                        "Margins": {
+                                            "Bottom": 0,
+                                            "Left": 0,
+                                            "Right": 0,
+                                            "Top": 0
+                                        },
+                                        "Spacing": 0,
+                                        "State": "AAAA/wAAAAEAAAADAAAAGgAAADQAAACuAP////8BAAAAAQA=",
+                                        "Widgets": [
+                                            {
+                                                "MainMenuButton": {
+                                                    "Margins": {
+                                                        "Bottom": 0,
+                                                        "Left": 0,
+                                                        "Right": 0,
+                                                        "Top": 0
+                                                    }
+                                                }
+                                            },
+                                            {
+                                                "PlayerControls": {
+                                                    "Margins": {
+                                                        "Bottom": 0,
+                                                        "Left": 0,
+                                                        "Right": 0,
+                                                        "Top": 0
+                                                    },
+                                                    "ShowNext": false,
+                                                    "ShowPause": false,
+                                                    "ShowPlay": false,
+                                                    "ShowPlayPause": true,
+                                                    "ShowPrevious": false,
+                                                    "ShowRandomTrack": false,
+                                                    "ShowStop": true
+                                                }
+                                            },
+                                            {
+                                                "Oscilloscope": {
+                                                    "Background": {
+                                                        "BackgroundBlur": 0,
+                                                        "BackgroundCoverType": 0,
+                                                        "BackgroundCustomImage": "",
+                                                        "BackgroundFadeDuration": 0,
+                                                        "BackgroundImageMode": 0,
+                                                        "BackgroundMaxSize": 0,
+                                                        "BackgroundOpacity": 40,
+                                                        "BackgroundPosition": 4,
+                                                        "BackgroundScaling": 0,
+                                                        "BackgroundTrackPreference": 0
+                                                    },
+                                                    "BackgroundColour": "#00000000",
+                                                    "CurveDurationMs": 100,
+                                                    "DownmixMode": 1,
+                                                    "ShowZeroLine": false,
+                                                    "UpdateFps": 30,
+                                                    "UseCustomColours": true,
+                                                    "ZoomPercent": 100
+                                                }
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "SplitterVertical": {
+                            "Locked": [
+                                true,
+                                false
+                            ],
+                            "Margins": {
+                                "Bottom": 0,
+                                "Left": 0,
+                                "Right": 0,
+                                "Top": 0
+                            },
+                            "Spacing": 0,
+                            "State": "AAAA/wAAAAEAAAACAAAAGAAAAo0A/////wEAAAACAA==",
+                            "Widgets": [
+                                {
+                                    "RadioSearch": {
+                                        "BitrateFilterPinned": false,
+                                        "CodecFilterPinned": false,
+                                        "CountryFilterPinned": false,
+                                        "GenreFilterPinned": false,
+                                        "LanguageFilterPinned": false,
+                                        "Margins": {
+                                            "Bottom": 0,
+                                            "Left": 0,
+                                            "Right": 0,
+                                            "Top": 0
+                                        },
+                                        "ShowFilterText": false,
+                                        "TagFilterPinned": false
+                                    }
+                                },
+                                {
+                                    "RadioBrowser": {
+                                        "AlternatingRows": false,
+                                        "AutoFitArtwork": false,
+                                        "Background": {
+                                            "BackgroundBlur": 0,
+                                            "BackgroundCoverType": 0,
+                                            "BackgroundCustomImage": "",
+                                            "BackgroundFadeDuration": 0,
+                                            "BackgroundImageMode": 0,
+                                            "BackgroundMaxSize": 0,
+                                            "BackgroundOpacity": 40,
+                                            "BackgroundPosition": 4,
+                                            "BackgroundScaling": 0,
+                                            "BackgroundTrackPreference": 0
+                                        },
+                                        "Captions": 2,
+                                        "Display": 0,
+                                        "DoubleClickAction": 5,
+                                        "HideBroken": true,
+                                        "ID": "4d27f69d01c14d67bc67eed212241192",
+                                        "IconCornerRadius": 0,
+                                        "IconHorizontalGap": 0,
+                                        "IconMargins": {
+                                            "Bottom": 0,
+                                            "Left": 0,
+                                            "Right": 0,
+                                            "Top": 0
+                                        },
+                                        "IconSize": 46,
+                                        "IconVerticalGap": 0,
+                                        "Margins": {
+                                            "Bottom": 0,
+                                            "Left": 0,
+                                            "Right": 0,
+                                            "Top": 0
+                                        },
+                                        "MiddleClickAction": 0,
+                                        "PlaybackOnSend": true,
+                                        "PlayingRowColour": "#ff242424",
+                                        "RowHeight": 0,
+                                        "SavedCaptions": 2,
+                                        "SavedDisplay": 0,
+                                        "SavedState": "",
+                                        "SeparateSavedView": false,
+                                        "ShowFilterBar": true,
+                                        "ShowHeader": true,
+                                        "ShowIcons": true,
+                                        "ShowSavedIcons": true,
+                                        "ShowScrollbar": true,
+                                        "ShowToolTips": true,
+                                        "State": "AAAAlXjaY2Bg4GBgYNQHYmsGBCgB4nQkPgeUZgRiJiBmBmIWIGYFYjYgZgepsb+uwmNhekTB/obc8++8BoL2+3YEvm6V22F/JFbc9WJJrP3BndITgch+f+MPeSCyX680wzzyk4b9hslh/ctn3GaEWsAGAEqKHvE=",
+                                        "UniformIcons": true,
+                                        "UseIconGapsForSideCaptions": false
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ],
+    "WindowSize": {
+        "Height": 239,
+        "Width": 1076
+    }
+}

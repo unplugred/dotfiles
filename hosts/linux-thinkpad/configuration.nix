@@ -89,7 +89,7 @@
 		exiftool
 
 		# --- MEDIA ---
-		strawberry
+		fooyin
 		sonic-visualiser
 		nicotine-plus
 		puddletag

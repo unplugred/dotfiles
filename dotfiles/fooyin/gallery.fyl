@@ -1,0 +1,568 @@
+{
+    "Name": "gallery",
+    "Options": {
+        "ApplyWindowSize": true
+    },
+    "ToolbarState": "AAAA/wAAAAH9AAAAAAAAB3wAAAIPAAAABAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAWAE0AZQBuAHUAVABvAG8AbABiAGEAcgAAAAAA/////wAAAAAAAAAA",
+    "Toolbars": [
+    ],
+    "Version": 1,
+    "Widgets": [
+        {
+            "SplitterVertical": {
+                "Locked": [
+                    false,
+                    true
+                ],
+                "Margins": {
+                    "Bottom": 0,
+                    "Left": 0,
+                    "Right": 0,
+                    "Top": 0
+                },
+                "Spacing": 0,
+                "State": "AAAA/wAAAAEAAAACAAAC3QAAABgA/////wEAAAACAA==",
+                "Widgets": [
+                    {
+                        "SplitterHorizontal": {
+                            "Margins": {
+                                "Bottom": 0,
+                                "Left": 0,
+                                "Right": 0,
+                                "Top": 0
+                            },
+                            "Spacing": 0,
+                            "State": "AAAA/wAAAAEAAAACAAAFPQAAAkMA/////wEAAAABAA==",
+                            "Widgets": [
+                                {
+                                    "LibraryFilter": {
+                                        "AlternatingRows": false,
+                                        "Artwork": 0,
+                                        "ArtworkCornerRadius": 0,
+                                        "ArtworkHoverFrame": {
+                                            "Colour": "",
+                                            "Enabled": false,
+                                            "Width": 2
+                                        },
+                                        "ArtworkMargins": {
+                                            "Bottom": 0,
+                                            "Left": 0,
+                                            "Right": 0,
+                                            "Top": 0
+                                        },
+                                        "ArtworkScaling": 0,
+                                        "ArtworkSelectionFrame": {
+                                            "Colour": "",
+                                            "Enabled": false,
+                                            "Width": 4
+                                        },
+                                        "AutoFitArtwork": true,
+                                        "AutoSwitch": true,
+                                        "Background": {
+                                            "BackgroundBlur": 0,
+                                            "BackgroundCoverType": 0,
+                                            "BackgroundCustomImage": "",
+                                            "BackgroundFadeDuration": 0,
+                                            "BackgroundImageMode": 3,
+                                            "BackgroundMaxSize": 0,
+                                            "BackgroundOpacity": 40,
+                                            "BackgroundPosition": 4,
+                                            "BackgroundScaling": 0,
+                                            "BackgroundTrackPreference": 0
+                                        },
+                                        "Captions": 1,
+                                        "Columns": "1|3|6|7",
+                                        "CoverFlow": {
+                                            "AnimateScrolling": true,
+                                            "AnimationDuration": 200,
+                                            "AutoFitArtwork": true,
+                                            "BackgroundBlending": 30,
+                                            "CentreSpacing": 70,
+                                            "FrameWidth": 0,
+                                            "ItemsPerSide": 0,
+                                            "LabelSpacing": 10,
+                                            "LabelsAboveArtwork": false,
+                                            "LabelsOnArtwork": false,
+                                            "MinimumArtworkSize": 0,
+                                            "OverlayLabelsOnReflections": false,
+                                            "Perspective": 100,
+                                            "ReflectionGap": 2,
+                                            "ReflectionHeight": 30,
+                                            "ReflectionOpacity": 40,
+                                            "ScrollSensitivity": 100,
+                                            "ShowLabels": true,
+                                            "ShowReflection": true,
+                                            "SideArtworkTilt": 55,
+                                            "SideSpacing": 30,
+                                            "SizeProgression": 85
+                                        },
+                                        "Display": 1,
+                                        "DoubleClickAction": 3,
+                                        "ExpandGroups": true,
+                                        "ExpandedArtwork": false,
+                                        "ExpansionAlternatingRows": false,
+                                        "ExpansionAnimated": true,
+                                        "ExpansionAnimationDuration": 250,
+                                        "ExpansionArtworkAutoMargins": false,
+                                        "ExpansionArtworkMargins": {
+                                            "Bottom": 10,
+                                            "Left": 10,
+                                            "Right": 10,
+                                            "Top": 10
+                                        },
+                                        "ExpansionArtworkOnLeft": true,
+                                        "ExpansionArtworkReflection": false,
+                                        "ExpansionArtworkReflectionGap": 3,
+                                        "ExpansionArtworkReflectionHeight": 33,
+                                        "ExpansionArtworkReflectionOpacity": 35,
+                                        "ExpansionArtworkSize": 100,
+                                        "ExpansionBackground": {
+                                            "BackgroundBlur": 0,
+                                            "BackgroundCoverType": 0,
+                                            "BackgroundCustomImage": "",
+                                            "BackgroundFadeDuration": 0,
+                                            "BackgroundImageMode": 1,
+                                            "BackgroundMaxSize": 0,
+                                            "BackgroundOpacity": 20,
+                                            "BackgroundPosition": 4,
+                                            "BackgroundScaling": 0,
+                                            "BackgroundTrackPreference": 0
+                                        },
+                                        "ExpansionBackgroundColour": "#00000000",
+                                        "ExpansionDoubleClickAction": -1,
+                                        "ExpansionMatchGridMargins": false,
+                                        "ExpansionMaximumColumns": 0,
+                                        "ExpansionMiddleClickAction": -1,
+                                        "ExpansionMinimumColumnWidth": 98,
+                                        "ExpansionMinimumRows": 4,
+                                        "ExpansionPlayingRowColour": "",
+                                        "ExpansionPlayingRowFont": "",
+                                        "ExpansionPosition": 0,
+                                        "ExpansionScripts": {
+                                            "Footer": "",
+                                            "GroupBy": "",
+                                            "Header": "<sized=1><b>%filter_columns%</b></sized>",
+                                            "Subheader": "",
+                                            "Track": "[$if2(%playingicon%,[$num(%tracknumber%,2)])  ]%title%<right>%length%</right>"
+                                        },
+                                        "ExpansionShowCloseButton": true,
+                                        "ExpansionStretchColumns": false,
+                                        "FilterSource": 0,
+                                        "GridMargins": {
+                                            "Bottom": 0,
+                                            "Left": 0,
+                                            "Right": 0,
+                                            "Top": 0
+                                        },
+                                        "Group": "05fb4b96926746b3b0e994a528136bb6",
+                                        "HighlightHoveredCaptions": true,
+                                        "HighlightSelectedCaptions": true,
+                                        "ID": "4651511d99074ae3bf0b945f4f0c647a",
+                                        "IconHeight": 130,
+                                        "IconHorizontalGap": 4,
+                                        "IconVerticalGap": 0,
+                                        "IconWidth": 130,
+                                        "Index": 0,
+                                        "KeepAlive": true,
+                                        "Margins": {
+                                            "Bottom": 0,
+                                            "Left": 0,
+                                            "Right": 0,
+                                            "Top": 0
+                                        },
+                                        "MiddleClickAction": 0,
+                                        "OverrideArtworkMargins": true,
+                                        "OverrideGridMargins": true,
+                                        "PlaylistEnabled": false,
+                                        "PlaylistName": "Filter Results",
+                                        "RestoreState": true,
+                                        "RowHeight": 0,
+                                        "ScrollPosition": 0,
+                                        "SendPlayback": true,
+                                        "ShowHeader": true,
+                                        "ShowScrollbar": true,
+                                        "ShowSummary": false,
+                                        "Source": -1,
+                                        "State": "AAAAVXjaY2BgYGFgYFwMxJxAXAGhQWIMjAwQwATEzCAx+yv2vs5frtjbn5wJArPsL6lLKhVOUofxGaGamADsfREM"
+                                    }
+                                },
+                                {
+                                    "TabStack": {
+                                        "LastTab": 0,
+                                        "Margins": {
+                                            "Bottom": 0,
+                                            "Left": 0,
+                                            "Right": 0,
+                                            "Top": 0
+                                        },
+                                        "Position": "North",
+                                        "RememberLastTab": true,
+                                        "State": "\u001f\u001f",
+                                        "Widgets": [
+                                            {
+                                                "SplitterVertical": {
+                                                    "Margins": {
+                                                        "Bottom": 0,
+                                                        "Left": 0,
+                                                        "Right": 0,
+                                                        "Top": 0
+                                                    },
+                                                    "Spacing": 0,
+                                                    "State": "AAAA/wAAAAEAAAACAAABmgAAAJ4A/////wEAAAACAA==",
+                                                    "Widgets": [
+                                                        {
+                                                            "Playlist": {
+                                                                "AlternatingRows": false,
+                                                                "ArtworkCornerRadius": 0,
+                                                                "ArtworkReflection": false,
+                                                                "ArtworkReflectionGap": 3,
+                                                                "ArtworkReflectionHeight": 33,
+                                                                "ArtworkReflectionOpacity": 35,
+                                                                "BackgroundBlur": 0,
+                                                                "BackgroundCoverType": 0,
+                                                                "BackgroundCustomImage": "",
+                                                                "BackgroundFadeDuration": 0,
+                                                                "BackgroundImageMode": 3,
+                                                                "BackgroundMaxSize": 0,
+                                                                "BackgroundOpacity": 40,
+                                                                "BackgroundPosition": 4,
+                                                                "BackgroundScaling": 0,
+                                                                "BackgroundTrackPreference": 0,
+                                                                "Columns": "8:132|3|0:2|1|7:2",
+                                                                "CustomColumns": false,
+                                                                "DoubleClickAction": 5,
+                                                                "HeaderState": "AAAAZXjaY2BgYGVgYBDBgkHiIMAIxExAzAzELCBx+3U7Al+3yu2wvwGmguy3VD10XydSDefvnAkCs0AaGf4DAQCORBkY",
+                                                                "ID": "61363e62bb114a979e7631b505116bd1",
+                                                                "ImagePadding": 0,
+                                                                "ImagePaddingTop": 0,
+                                                                "Margins": {
+                                                                    "Bottom": 0,
+                                                                    "Left": 0,
+                                                                    "Right": 0,
+                                                                    "Top": 0
+                                                                },
+                                                                "MiddleClickAction": 0,
+                                                                "Preset": 0,
+                                                                "ShowHeader": false,
+                                                                "ShowScrollbar": true,
+                                                                "SingleMode": false,
+                                                                "StartPlaybackOnSend": false,
+                                                                "StickyArtwork": true,
+                                                                "StickyHeaders": false,
+                                                                "StickySubheaders": false
+                                                            }
+                                                        },
+                                                        {
+                                                            "ArtworkPanel": {
+                                                                "ArtworkScaling": 0,
+                                                                "CoverAlignment": 132,
+                                                                "CoverType": 0,
+                                                                "DoubleClickAction": 1,
+                                                                "FadeCoverChanges": false,
+                                                                "FadeDurationMs": 1000,
+                                                                "MiddleClickAction": 3,
+                                                                "TrackPreference": 0
+                                                            }
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "SplitterVertical": {
+                                                    "Margins": {
+                                                        "Bottom": 0,
+                                                        "Left": 0,
+                                                        "Right": 0,
+                                                        "Top": 0
+                                                    },
+                                                    "Spacing": 0,
+                                                    "State": "AAAA/wAAAAEAAAACAAAAXwAAAVEA/////wEAAAACAA==",
+                                                    "Widgets": [
+                                                        {
+                                                            "SplitterHorizontal": {
+                                                                "Margins": {
+                                                                    "Bottom": 0,
+                                                                    "Left": 0,
+                                                                    "Right": 0,
+                                                                    "Top": 0
+                                                                },
+                                                                "Spacing": 0,
+                                                                "State": "AAAA/wAAAAEAAAACAAAAnwAAAZoA/////wEAAAABAA==",
+                                                                "Widgets": [
+                                                                    {
+                                                                        "ArtworkPanel": {
+                                                                            "ArtworkScaling": 0,
+                                                                            "CoverAlignment": 132,
+                                                                            "CoverType": 0,
+                                                                            "DoubleClickAction": 1,
+                                                                            "FadeCoverChanges": false,
+                                                                            "FadeDurationMs": 1000,
+                                                                            "MiddleClickAction": 3,
+                                                                            "TrackPreference": 0
+                                                                        }
+                                                                    },
+                                                                    {
+                                                                        "ScriptDisplay": {
+                                                                            "BackgroundBlur": 0,
+                                                                            "BackgroundColour": "",
+                                                                            "BackgroundCoverType": 0,
+                                                                            "BackgroundCustomImage": "",
+                                                                            "BackgroundFadeDuration": 0,
+                                                                            "BackgroundImageMode": 0,
+                                                                            "BackgroundMaxSize": 0,
+                                                                            "BackgroundOpacity": 40,
+                                                                            "BackgroundPosition": 4,
+                                                                            "BackgroundScaling": 0,
+                                                                            "BackgroundTrackPreference": 0,
+                                                                            "Font": "",
+                                                                            "ForegroundColour": "",
+                                                                            "HorizontalAlignment": 1,
+                                                                            "LinkColour": "",
+                                                                            "Margins": {
+                                                                                "Bottom": 0,
+                                                                                "Left": 0,
+                                                                                "Right": 0,
+                                                                                "Top": 0
+                                                                            },
+                                                                            "Script": "<b><sized=2>[%albumartist% - ]%title%</sized></b>\n$crlf()\n%album% (%year%)<right><alpha=180>%track%/%trackcount% | %length%</alpha></right>\n$crlf()\n<hr/>",
+                                                                            "ShowScrollbar": false,
+                                                                            "TrackPreference": 0,
+                                                                            "VerticalAlignment": 64
+                                                                        }
+                                                                    }
+                                                                ]
+                                                            }
+                                                        },
+                                                        {
+                                                            "Lyrics": {
+                                                                "Alignment": 132,
+                                                                "BackgroundBlur": 0,
+                                                                "BackgroundCoverType": 0,
+                                                                "BackgroundCustomImage": "",
+                                                                "BackgroundFadeDuration": 0,
+                                                                "BackgroundImageMode": 3,
+                                                                "BackgroundMaxSize": 0,
+                                                                "BackgroundOpacity": 40,
+                                                                "BackgroundPosition": 4,
+                                                                "BackgroundScaling": 0,
+                                                                "BackgroundTrackPreference": 0,
+                                                                "BaseFont": "",
+                                                                "BottomMargin": 0,
+                                                                "CentreFirstSyncedLine": false,
+                                                                "CentreLastSyncedLine": true,
+                                                                "EdgeFadeMode": 1,
+                                                                "EdgeFadeSize": 10,
+                                                                "LeftMargin": 0,
+                                                                "LineFont": "",
+                                                                "LineSpacing": 5,
+                                                                "Margins": {
+                                                                    "Bottom": 0,
+                                                                    "Left": 0,
+                                                                    "Right": 0,
+                                                                    "Top": 0
+                                                                },
+                                                                "NoLyricsScript": "[Artist: %artist%$crlf(2)][Album: %album%$crlf(2)]Title: %title%",
+                                                                "ProgressFill": 0,
+                                                                "RightMargin": 0,
+                                                                "ScrollDuration": 500,
+                                                                "ScrollMode": 1,
+                                                                "SeekOnClick": false,
+                                                                "ShowScrollbar": false,
+                                                                "TopMargin": 0,
+                                                                "UseCustomColours": false,
+                                                                "WordFont": "",
+                                                                "WordLineFont": ""
+                                                            }
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "ProjectM": {
+                                                    "AspectCorrection": true,
+                                                    "BeatSensitivity": 1,
+                                                    "CycleFavouritesOnly": false,
+                                                    "HardCutDuration": 60,
+                                                    "HardCutSensitivity": 1,
+                                                    "HardCutsEnabled": false,
+                                                    "Margins": {
+                                                        "Bottom": 0,
+                                                        "Left": 0,
+                                                        "Right": 0,
+                                                        "Top": 0
+                                                    },
+                                                    "MaxFps": 60,
+                                                    "MeshHeight": 36,
+                                                    "MeshWidth": 48,
+                                                    "PresetDuration": 16,
+                                                    "PresetLock": false,
+                                                    "PresetShuffle": true,
+                                                    "RememberPreset": false,
+                                                    "ScanRecursive": true,
+                                                    "SoftCutDuration": 2.7
+                                                }
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "SplitterHorizontal": {
+                            "Locked": [
+                                true,
+                                false,
+                                true,
+                                false,
+                                true,
+                                false
+                            ],
+                            "Margins": {
+                                "Bottom": 0,
+                                "Left": 0,
+                                "Right": 0,
+                                "Top": 0
+                            },
+                            "Spacing": 0,
+                            "State": "AAAA/wAAAAEAAAAGAAAAGwAAAE8AAAA0AAABmwAAAD8AAAByAP////8BAAAAAQA=",
+                            "Widgets": [
+                                {
+                                    "MainMenuButton": {
+                                        "Margins": {
+                                            "Bottom": 0,
+                                            "Left": 0,
+                                            "Right": 0,
+                                            "Top": 0
+                                        }
+                                    }
+                                },
+                                {
+                                    "SearchBar": {
+                                        "AutoSearch": true,
+                                        "Margins": {
+                                            "Bottom": 0,
+                                            "Left": 0,
+                                            "Right": 0,
+                                            "Top": 0
+                                        },
+                                        "Placeholder": "",
+                                        "SearchMode": 1,
+                                        "ShowAll": true,
+                                        "Widgets": "4651511d99074ae3bf0b945f4f0c647a"
+                                    }
+                                },
+                                {
+                                    "PlayerControls": {
+                                        "Margins": {
+                                            "Bottom": 0,
+                                            "Left": 0,
+                                            "Right": 0,
+                                            "Top": 0
+                                        },
+                                        "ShowNext": true,
+                                        "ShowPause": false,
+                                        "ShowPlay": false,
+                                        "ShowPlayPause": true,
+                                        "ShowPrevious": false,
+                                        "ShowRandomTrack": false,
+                                        "ShowStop": false
+                                    }
+                                },
+                                {
+                                    "WaveBar": {
+                                        "Background": {
+                                            "BackgroundBlur": 0,
+                                            "BackgroundCoverType": 0,
+                                            "BackgroundCustomImage": "",
+                                            "BackgroundFadeDuration": 0,
+                                            "BackgroundImageMode": 3,
+                                            "BackgroundMaxSize": 0,
+                                            "BackgroundOpacity": 40,
+                                            "BackgroundPosition": 4,
+                                            "BackgroundScaling": 0,
+                                            "BackgroundTrackPreference": 0
+                                        },
+                                        "BarGap": 0,
+                                        "BarWidth": 1,
+                                        "BgPlayedColour": "#00000000",
+                                        "BgUnplayedColour": "#00000000",
+                                        "CentreGap": 0,
+                                        "ChannelScale": 1,
+                                        "CursorColour": "#ffd9d9d9",
+                                        "CursorWidth": 2,
+                                        "DecibelScale": false,
+                                        "Downmix": 2,
+                                        "Margins": {
+                                            "Bottom": 0,
+                                            "Left": 0,
+                                            "Right": 0,
+                                            "Top": 0
+                                        },
+                                        "MaxPlayedColour": "#ffd9d9d9",
+                                        "MaxScale": 1,
+                                        "MaxUnplayedColour": "#ff8c8c8c",
+                                        "MinPlayedColour": "#ffd9d9d9",
+                                        "MinUnplayedColour": "#ff8c8c8c",
+                                        "Mode": 3,
+                                        "NormaliseToPeak": false,
+                                        "PeakDisplayMode": 0,
+                                        "RmsMaxPlayedColour": "#ff8c8c8c",
+                                        "RmsMaxUnplayedColour": "#ff414141",
+                                        "RmsMinPlayedColour": "#ff8c8c8c",
+                                        "RmsMinUnplayedColour": "#ff414141",
+                                        "SeekingCursorColour": "#ffd9d9d9",
+                                        "ShowCursor": true,
+                                        "ShowLabels": true,
+                                        "ShowPlayedThreshold": false,
+                                        "ShowRemainingTime": true,
+                                        "SupersampleFactor": 1,
+                                        "TrackPreference": 0,
+                                        "UseCustomColours": true
+                                    }
+                                },
+                                {
+                                    "PlaylistControls": {
+                                        "Margins": {
+                                            "Bottom": 0,
+                                            "Left": 0,
+                                            "Right": 0,
+                                            "Top": 0
+                                        }
+                                    }
+                                },
+                                {
+                                    "Oscilloscope": {
+                                        "Background": {
+                                            "BackgroundBlur": 0,
+                                            "BackgroundCoverType": 0,
+                                            "BackgroundCustomImage": "",
+                                            "BackgroundFadeDuration": 0,
+                                            "BackgroundImageMode": 3,
+                                            "BackgroundMaxSize": 0,
+                                            "BackgroundOpacity": 40,
+                                            "BackgroundPosition": 4,
+                                            "BackgroundScaling": 0,
+                                            "BackgroundTrackPreference": 0
+                                        },
+                                        "BackgroundColour": "#00000000",
+                                        "CurveDurationMs": 100,
+                                        "DownmixMode": 1,
+                                        "ShowZeroLine": false,
+                                        "UpdateFps": 30,
+                                        "UseCustomColours": true,
+                                        "ZoomPercent": 100
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ],
+    "WindowSize": {
+        "Height": 527,
+        "Width": 1916
+    }
+}
