@@ -14,7 +14,7 @@
 		"background": "transparent"
 	},
 	"transient_prompt": {
-		"template": "<,p:fg> \uea83 {{ .Folder }} </><p:fg,transparent>\ue0b0</> ",
+		"template": "<,p:fg> \ue5fe {{ .Folder }} </><p:fg,transparent>\ue0b0</> ",
 		"foreground": "transparent",
 		"background": "transparent"
 	},
