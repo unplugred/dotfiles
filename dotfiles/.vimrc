@@ -1,8 +1,8 @@
 " vimplug
 let data_dir = has('nvim') ? stdpath('data') . '/site' : '~/.vim'
 if empty(glob(data_dir . '/autoload/plug.vim'))
-  silent execute '!curl -fLo '.data_dir.'/autoload/plug.vim --create-dirs  https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim'
-  autocmd VimEnter * PlugInstall --sync | source $MYVIMRC
+	silent execute '!curl -fLo '.data_dir.'/autoload/plug.vim --create-dirs  https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim'
+	autocmd VimEnter * PlugInstall --sync | source $MYVIMRC
 endif
 
 call plug#begin('~/.local/share/nvim/plugged')
@@ -22,7 +22,7 @@ Plug 'junegunn/goyo.vim', { 'on': 'Goyo' }
 " css colors highlighted
 Plug 'ap/vim-css-color'
 " color theme
-Plug 'junegunn/seoul256.vim'
+Plug 'danilo-augusto/vim-afterglow'
 " git diff
 Plug 'mhinz/vim-signify'
 " rainbow parentheses
@@ -143,8 +143,9 @@ set noexpandtab
 autocmd FileType python setlocal noexpandtab
 
 " color theme
-let g:seoul256_background=235
-color seoul256
+let g:afterglow_blackout=1
+color habamax
+highlight Normal guibg=black
 set background=dark
 let g:terminal_color_0 ='#4e4e4e'
 let g:terminal_color_1 ='#d68787'
@@ -162,11 +163,11 @@ let g:terminal_color_12='#add4fb'
 let g:terminal_color_13='#ffafaf'
 let g:terminal_color_14='#87d7d7'
 let g:terminal_color_15='#e4e4e4'
-highlight Terminal guibg='#3a3a3a'
-highlight Terminal guifg='#d0d0d0'
+"highlight Terminal guibg='#3a3a3a'
+"highlight Terminal guifg='#d0d0d0'
 
 " transparency
-let g:neovide_opacity=0.95
+let g:neovide_opacity=0.9
 set pumblend=40
 set winblend=40
 if !exists("g:neovide")

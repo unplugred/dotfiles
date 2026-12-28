@@ -2,7 +2,7 @@ fontforge.View.DefaultFont: 12pt IBM 3270 Nerd Font
 fontforge.View.LabelFont: ^View.DefaultFont
 fontforge.View.MonoFont: ^View.DefaultFont
 fontforge.View.SerifFont: ^View.DefaultFont
-fontforge.View.Background: #333233
+fontforge.View.Background: #000000
 
 fontforge.FontView.GlyphFGColor: #d9d9d9
 fontforge.FontView.GlyphInfoColor: #9a7372
@@ -34,7 +34,7 @@ fontforge.CharView.PointOfInflectionColor: #008080
 fontforge.CharView.AlmostHVColor: #00ff80
 fontforge.CharView.NextCPColor: #007090
 fontforge.CharView.PrevCPColor: #cc00cc
-fontforge.CharView.SelectedCPColor: #333233
+fontforge.CharView.SelectedCPColor: #000000
 fontforge.CharView.AnchorColor: #0040ff
 fontforge.CharView.LabelFont: ^View.DefaultFont
 fontforge.CharView.IconFont: ^View.DefaultFont
@@ -160,7 +160,7 @@ fontforge.Validate.Font: ^View.DefaultFont
 fontforge.Warnings.Font: ^View.DefaultFont
 
 fontforge.Splash.Foreground: #d9d9d9
-fontforge.Splash.Background: #333233
+fontforge.Splash.Background: #000000
 fontforge.Splash.Font: ^View.DefaultFont
 fontforge.Splash.ItalicFont: italic ^Splash.Font
 fontforge.Splash.MonoFont: ^View.MonoFont
@@ -170,7 +170,7 @@ fontforge.SFTextArea.Box.ActiveInner: False
 fontforge.SFTextArea.Box.Padding: 0
 fontforge.SFTextArea.Font: ^View.MonoFont
 
-Gdraw.Background: #333233
+Gdraw.Background: #000000
 Gdraw.Foreground: #d9d9d9
 Gdraw.WarningForeground: #bd4337
 Gdraw.ScreenResolution: 0
@@ -190,7 +190,7 @@ Gdraw.GGadget.Popup.LifeTime: 20000
 Gdraw.GProgress.Font: ^View.MonoFont
 Gdraw.GProgress.Foreground: #d9d9d9
 Gdraw.GProgress.FillColor: #007173
-Gdraw.GProgress.Background: #333233
+Gdraw.GProgress.Background: #000000
 
 Gdraw.GGadget.Box.BorderInner: False
 Gdraw.GGadget.Box.BorderOuter: False
@@ -201,10 +201,10 @@ Gdraw.GGadget.Box.DrawDefault: False
 Gdraw.GGadget.Box.GradientBG: False
 Gdraw.GGadget.Box.NormalForeground: #d9d9d9
 Gdraw.GGadget.Box.DisabledForeground: #b5b4b3
-Gdraw.GGadget.Box.NormalBackground: #333233
-Gdraw.GGadget.Box.DisabledBackground: #333233
-Gdraw.GGadget.Box.PressedBackground: #333233
-Gdraw.GGadget.Box.GradientStartCol: #333233
+Gdraw.GGadget.Box.NormalBackground: #000000
+Gdraw.GGadget.Box.DisabledBackground: #000000
+Gdraw.GGadget.Box.PressedBackground: #000000
+Gdraw.GGadget.Box.GradientStartCol: #000000
 Gdraw.GGadget.Box.BorderBrightest: #4b4b4b
 Gdraw.GGadget.Box.BorderBrighter: #4b4b4b
 Gdraw.GGadget.Box.BorderDarker: #4b4b4b
@@ -374,21 +374,21 @@ Gdraw.GNumericFieldSpinner.Box.BorderWidth: 1
 Gdraw.GNumericFieldSpinner.Box.Padding: 0
 
 Gdraw.GList.Box.BorderOuter: False
-Gdraw.GList.Box.NormalBackground: #333233
+Gdraw.GList.Box.NormalBackground: #000000
 Gdraw.GList.Box.BorderType: box
 Gdraw.GList.Font: ^View.DefaultFont
 
 Gdraw.GScrollBar.Box.BorderOuter: False
-Gdraw.GScrollBar.Box.NormalForeground: #333233
-Gdraw.GScrollBar.Box.DisabledForeground: #333233
-Gdraw.GScrollBar.Box.NormalBackground: #333233
-Gdraw.GScrollBar.Box.GradientStartCol: #333233
-Gdraw.GScrollBar.Box.BorderBrightest: #333233
-Gdraw.GScrollBar.Box.BorderDarker: #333233
-Gdraw.GScrollBar.Box.BorderDarkest: #333233
-Gdraw.GScrollBar.Box.BorderInnerCol: #333233
-Gdraw.GScrollBar.Box.BorderOuterCol: #333233
-Gdraw.GScrollBar.Box.ActiveBorder: #333233
+Gdraw.GScrollBar.Box.NormalForeground: #000000
+Gdraw.GScrollBar.Box.DisabledForeground: #000000
+Gdraw.GScrollBar.Box.NormalBackground: #000000
+Gdraw.GScrollBar.Box.GradientStartCol: #000000
+Gdraw.GScrollBar.Box.BorderBrightest: #000000
+Gdraw.GScrollBar.Box.BorderDarker: #000000
+Gdraw.GScrollBar.Box.BorderDarkest: #000000
+Gdraw.GScrollBar.Box.BorderInnerCol: #000000
+Gdraw.GScrollBar.Box.BorderOuterCol: #000000
+Gdraw.GScrollBar.Box.ActiveBorder: #000000
 Gdraw.GScrollBar.Box.BorderType: none
 Gdraw.GScrollBar.Box.BorderWidth: 0
 Gdraw.GScrollBar.Box.Padding: 0
@@ -415,8 +415,8 @@ Gdraw.GScrollBarThumb.Box.BorderWidth: 0
 Gdraw.GScrollBarThumb.Box.Padding: 0
 Gdraw.GScrollBarThumb.Box.Radius: 1
 
-Gdraw.GGroup.Box.NormalBackground: #333233
-Gdraw.GGroup.Box.DisabledBackground: #333233
+Gdraw.GGroup.Box.NormalBackground: #000000
+Gdraw.GGroup.Box.DisabledBackground: #000000
 Gdraw.GGroup.Box.BorderType: none
 Gdraw.GGroup.Box.BorderShape: rect
 Gdraw.GGroup.Box.Padding: 0
@@ -432,8 +432,8 @@ Gdraw.GHVBox.Box.BorderType: none
 Gdraw.GHVBox.Box.BorderShape: rect
 Gdraw.GHVBox.Box.Padding: 0
 
-Gdraw.GGroup.Box.NormalBackground: #333233
-Gdraw.GGroup.Box.DisabledBackground: #333233
+Gdraw.GGroup.Box.NormalBackground: #000000
+Gdraw.GGroup.Box.DisabledBackground: #000000
 Gdraw.GGroup.Box.BorderType: none
 Gdraw.GGroup.Box.BorderShape: rect
 Gdraw.GGroup.Box.Padding: 0
@@ -448,7 +448,7 @@ Gdraw.GScroll1Box.Box.Padding: 0
 
 Gdraw.GMenuBar.Box.BorderOuter: False
 Gdraw.GMenuBar.Box.GradientStartCol: #e5e4e3
-Gdraw.GMenuBar.Box.BorderInnerCol: #333233
+Gdraw.GMenuBar.Box.BorderInnerCol: #000000
 Gdraw.GMenuBar.Box.ActiveBorder: #007173
 Gdraw.GMenuBar.Box.BorderShape: rect
 Gdraw.GMenuBar.Box.BorderWidth: 1
@@ -456,7 +456,7 @@ Gdraw.GMenuBar.Box.Radius: 1
 Gdraw.GMenuBar.Font: ^View.DefaultFont
 
 Gdraw.GMenu.Box.BorderOuter: False
-Gdraw.GMenu.Box.NormalBackground: #333233
+Gdraw.GMenu.Box.NormalBackground: #000000
 Gdraw.GMenu.Box.BorderOuterCol: #4b4b4b
 Gdraw.GMenu.Box.BorderShape: rect
 Gdraw.GMenu.Box.Padding: 0
@@ -465,8 +465,8 @@ Gdraw.GMenu.MacIcons: False
 Gdraw.GMenu.3DLook: False
 Gdraw.GMenu.Grab: False
 
-Gdraw.GMatrixEdit.Box.NormalBackground: #333233
-Gdraw.GMatrixEdit.Box.DisabledBackground: #333233
+Gdraw.GMatrixEdit.Box.NormalBackground: #000000
+Gdraw.GMatrixEdit.Box.DisabledBackground: #000000
 Gdraw.GMatrixEdit.Box.BorderType: none
 Gdraw.GMatrixEdit.Box.BorderShape: rect
 Gdraw.GMatrixEdit.Box.BorderWidth: 0

@@ -7,7 +7,7 @@
         icon_alpha="1"
         icon_saturation="0.5"
         widget_emboss="#00000000"
-        editor_border="#333233"
+        editor_border="#000000"
         editor_outline="#00000000"
         editor_outline_active="#00000000"
         widget_text_cursor="#d9d9d9"
@@ -15,7 +15,7 @@
         panel_header="#4b4b4bf2"
         panel_title="#d9d9d9"
         panel_text="#d9d9d9"
-        panel_back="#333233f2"
+        panel_back="#000000f2"
         panel_sub_back="#00000000"
         panel_outline="#00000000"
         panel_active="#9a7372"
@@ -236,8 +236,8 @@
         </wcol_menu>
         <wcol_pulldown>
           <ThemeWidgetColors
-            outline="#33323300"
-            outline_sel="#33323300"
+            outline="#00000000"
+            outline_sel="#00000000"
             inner="#22222200"
             inner_sel="#ffffff1a"
             item="#ffffff8f"
@@ -254,7 +254,7 @@
           <ThemeWidgetColors
             outline="#00000000"
             outline_sel="#00000000"
-            inner="#333233f2"
+            inner="#000000f2"
             inner_sel="#9a7372"
             item="#d9d9d9"
             text="#d9d9d9"
@@ -300,8 +300,8 @@
         </wcol_tooltip>
         <wcol_menu_item>
           <ThemeWidgetColors
-            outline="#33323300"
-            outline_sel="#33323300"
+            outline="#00000000"
+            outline_sel="#00000000"
             inner="#18181800"
             inner_sel="#9a7372"
             item="#ffffff8f"
@@ -384,11 +384,11 @@
         </wcol_state>
         <wcol_tab>
           <ThemeWidgetColors
-            outline="#33323300"
-            outline_sel="#33323300"
-            inner="#33323300"
+            outline="#00000000"
+            outline_sel="#00000000"
+            inner="#00000000"
             inner_sel="#4b4b4bf2"
-            item="#33323300"
+            item="#00000000"
             text="#d9d9d9"
             text_sel="#d9d9d9"
             show_shaded="FALSE"
@@ -404,14 +404,14 @@
       <ThemeRegions>
         <asset_shelf>
           <ThemeRegionsAssetShelf
-            back="#33323300"
-            header_back="#33323300"
+            back="#00000000"
+            header_back="#00000000"
             >
           </ThemeRegionsAssetShelf>
         </asset_shelf>
         <channels>
           <ThemeRegionsChannels
-            back="#333233"
+            back="#000000"
             text="#d9d9d9"
             text_selected="#dfdebd"
             >
@@ -419,7 +419,7 @@
         </channels>
         <scrubbing>
           <ThemeRegionsScrubbing
-            back="#333233ff"
+            back="#000000ff"
             text="#808080"
             time_marker="#d9d9d980"
             time_marker_selected="#d9d9d9"
@@ -428,8 +428,8 @@
         </scrubbing>
         <sidebars>
           <ThemeRegionsSidebars
-            back="#33323300"
-            tab_back="#33323300"
+            back="#00000000"
+            tab_back="#00000000"
             >
           </ThemeRegionsSidebars>
         </sidebars>
@@ -561,8 +561,8 @@
             <gradients>
               <ThemeGradientColors
                 background_type="SINGLE_COLOR"
-                high_gradient="#333233f2"
-                gradient="#333233f2"
+                high_gradient="#000000f2"
+                gradient="#000000f2"
                 >
               </ThemeGradientColors>
             </gradients>
@@ -580,7 +580,7 @@
         >
         <space>
           <ThemeSpaceGeneric
-            back="#333233f2"
+            back="#000000f2"
             title="#d9d9d9"
             text="#a6a6a6"
             text_hi="#ffffff"
@@ -599,7 +599,7 @@
         >
         <space>
           <ThemeSpaceGeneric
-            back="#333233f2"
+            back="#000000f2"
             title="#d9d9d9"
             text="#d9d9d9"
             text_hi="#ffffff"
@@ -631,7 +631,7 @@
         >
         <space>
           <ThemeSpaceGeneric
-            back="#333233f2"
+            back="#000000f2"
             title="#d9d9d9"
             text="#a6a6a6"
             text_hi="#ffffff"
@@ -657,7 +657,7 @@
         >
         <space>
           <ThemeSpaceGeneric
-            back="#333233f2"
+            back="#000000f2"
             title="#d9d9d9"
             text="#a6a6a6"
             text_hi="#ffffff"
@@ -696,7 +696,7 @@
         >
         <space>
           <ThemeSpaceGeneric
-            back="#333233f2"
+            back="#000000f2"
             title="#d9d9d9"
             text="#d9d9d9"
             text_hi="#ffffff"
@@ -735,7 +735,7 @@
         >
         <space>
           <ThemeSpaceGeneric
-            back="#333233f2"
+            back="#000000f2"
             title="#d9d9d9"
             text="#a6a6a6"
             text_hi="#ffffff"
@@ -753,7 +753,7 @@
         >
         <space>
           <ThemeSpaceGeneric
-            back="#333233f2"
+            back="#000000f2"
             title="#e6e6e6"
             text="#d9d9d9"
             text_hi="#ffffff"
@@ -782,7 +782,7 @@
         >
         <space>
           <ThemeSpaceGeneric
-            back="#333233f2"
+            back="#000000f2"
             title="#d9d9d9"
             text="#d9d9d9"
             text_hi="#ffffff"
@@ -830,11 +830,11 @@
         >
         <space>
           <ThemeSpaceGeneric
-            back="#333233f2"
+            back="#000000f2"
             title="#d9d9d9"
             text="#d9d9d9"
             text_hi="#ffffff"
-            header="#333233f2"
+            header="#000000f2"
             header_text="#eeeeee"
             header_text_hi="#ffffff"
             >
@@ -854,11 +854,11 @@
         >
         <space>
           <ThemeSpaceGeneric
-            back="#333233f2"
+            back="#000000f2"
             title="#d9d9d9"
             text="#c3c3c3"
             text_hi="#ffffff"
-            header="#333233f2"
+            header="#000000f2"
             header_text="#eeeeee"
             header_text_hi="#ffffff"
             >
@@ -882,7 +882,7 @@
         >
         <space>
           <ThemeSpaceGeneric
-            back="#333233f2"
+            back="#000000f2"
             title="#d9d9d9"
             text="#d9d9d9"
             text_hi="#ffffff"
@@ -900,7 +900,7 @@
         >
         <space>
           <ThemeSpaceGeneric
-            back="#333233f2"
+            back="#000000f2"
             title="#d9d9d9"
             text="#d9d9d9"
             text_hi="#ffffff"
@@ -923,7 +923,7 @@
         >
         <space>
           <ThemeSpaceGeneric
-            back="#333233f2"
+            back="#000000f2"
             title="#d9d9d9"
             text="#d9d9d9"
             text_hi="#ffffff"
@@ -953,7 +953,7 @@
         >
         <space>
           <ThemeSpaceGeneric
-            back="#333233f2"
+            back="#000000f2"
             title="#d9d9d9"
             text="#a6a6a6"
             text_hi="#ffffff"
@@ -969,11 +969,11 @@
       <ThemeTopBar>
         <space>
           <ThemeSpaceGeneric
-            back="#333233f2"
+            back="#000000f2"
             title="#d9d9d9"
             text="#d9d9d9"
             text_hi="#ffffff"
-            header="#333233f2"
+            header="#000000f2"
             header_text="#d9d9d9"
             header_text_hi="#ffffff"
             >
@@ -985,11 +985,11 @@
       <ThemeStatusBar>
         <space>
           <ThemeSpaceGeneric
-            back="#333233f2"
+            back="#000000f2"
             title="#d9d9d9"
             text="#d9d9d9"
             text_hi="#ffffff"
-            header="#333233f2"
+            header="#000000f2"
             header_text="#d9d9d9"
             header_text_hi="#ffffff"
             >
@@ -1003,7 +1003,7 @@
         >
         <space>
           <ThemeSpaceGeneric
-            back="#333233f2"
+            back="#000000f2"
             title="#d9d9d9"
             text="#c3c3c3"
             text_hi="#ffffff"

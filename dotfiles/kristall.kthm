@@ -1,7 +1,7 @@
 [General]
 ansi_colors=black, darkred, darkgreen, darkgoldenrod, darkblue, darkmagenta, darkcyan, lightgray, gray, red, green, goldenrod, lightblue, magenta, cyan, white
 background_color=#252525
-blockquote_color=#333233
+blockquote_color=#000000
 margins_h=30
 margins_v=55
 name=kristall

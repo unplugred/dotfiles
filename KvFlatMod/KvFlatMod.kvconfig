@@ -43,8 +43,8 @@ no_inactiveness=false
 no_window_pattern=false
 opaque=kaffeine,kmplayer,subtitlecomposer,kdenlive,vlc,smplayer,smplayer2,avidemux,avidemux2_qt4,avidemux3_qt4,avidemux3_qt5,kamoso,QtCreator,VirtualBox,VirtualBoxVM,trojita,dragon,digikam,lyx
 popup_blurring=false
-reduce_menu_opacity=5
-reduce_window_opacity=5
+reduce_menu_opacity=10
+reduce_window_opacity=10
 respect_DE=true
 saturation=1.00
 scroll_arrows=false
@@ -67,7 +67,7 @@ tree_branch_line=false
 vertical_spin_indicators=false
 
 [GeneralColors]
-window.color=#333233
+window.color=#000000
 base.color=#25252500
 alt.base.color=#25252500
 button.color=#555555
